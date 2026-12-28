@@ -39,6 +39,7 @@ If you know any data tools or data providers for the video game industry that ar
 |[Lovelace](https://lovelace.gg/)||All||
 |[Lumos](https://asklumos.com/)||PC & Console|AI chatbot powered by the data of gameopedia.|
 |[Markan](https://markan.games)|free|PC|A plugin for Microsoft Excel and Google Sheets that streamlines the process of performing market analysis. It mainly uses data from Steam and you can use it to easily create your own models.|
+|[MetaBuff](https://metabuff.dev)|free|PC|Shows which weeks of your own Steamworks wishlist or sales CSV stand out from your game's usual week. Runs in the browser, no account, and the file is not uploaded.|
 |[Metacritic](https://www.metacritic.com/)||All||
 |[Moby Games](https://www.mobygames.com/)||PC||
 |[Naavik](https://naavik.co/)||All|Gaming research, consulting and advisory firm|
