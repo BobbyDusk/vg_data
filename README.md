@@ -21,6 +21,7 @@ If you know any data tools or data providers for the video game industry that ar
 |[Game Discover Co](https://gamediscover.co/)||PC||
 |[Game Oracle](https://www.game-oracle.com/)|Free or $20 per month for premium features)|PC|Research tools based on Steam.|
 |[Gameplainer](https://gameplainer.com/)||PC||
+|[Gameprijs.nl](https://gameprijs.nl/developers)|free|PC & Console|Prices of games, consoles and gift cards in the Netherlands as open JSON, with the fees at the checkout included. No key needed.|
 |[Gamesight](https://gamesight.io/)||||
 |[GamesIndustry.biz](https://www.gamesindustry.biz/)||All||
 |[GameRefinery](https://www.gamerefinery.com/)||Mobile||
